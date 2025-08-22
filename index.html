@@ -1,0 +1,63 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOALSEER VIP - Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚽ GOALSEER VIP - Admin Panel</h1>
+      <p class="lead">Manage Matches, Tips & VIP Packages</p>
+    </header>
+
+    <!-- Matches Section -->
+    <div class="card">
+      <h2>Matches & Odds</h2>
+      <div id="gamesList"></div>
+      <input type="text" id="matchInput" placeholder="Team A vs Team B">
+      <input type="text" id="oddsInput" placeholder="Odds">
+      <button id="addGameBtn" class="btn primary">Add Game</button>
+    </div>
+
+    <!-- Free Tips -->
+    <div class="card">
+      <h2>Today’s Free Tips</h2>
+      <textarea id="todayTipsInput" placeholder="Enter today’s free tips, one per line"></textarea>
+      <button id="saveTodayBtn" class="btn primary">Save Today’s Tips</button>
+    </div>
+
+    <div class="card">
+      <h2>Yesterday’s Results</h2>
+      <textarea id="yesterdayTipsInput" placeholder="Enter yesterday’s results, one per line"></textarea>
+      <button id="saveYesterdayBtn" class="btn primary">Save Yesterday’s Results</button>
+    </div>
+
+    <!-- VIP Odds -->
+    <div class="card">
+      <h2>VIP Packages Odds</h2>
+      <label>Bronze (2 odds):</label>
+      <textarea id="bronzeInput" placeholder="Enter Bronze tips here"></textarea>
+      <label>Silver (4 odds):</label>
+      <textarea id="silverInput" placeholder="Enter Silver tips here"></textarea>
+      <label>Platinum (10 odds):</label>
+      <textarea id="platinumInput" placeholder="Enter Platinum tips here"></textarea>
+      <label>Gold (50 odds):</label>
+      <textarea id="goldInput" placeholder="Enter Gold tips here"></textarea>
+      <button id="saveVIPBtn" class="btn primary">Save VIP Packages</button>
+    </div>
+
+    <footer>
+      🛠 Updates saved will reflect instantly on the User App.
+    </footer>
+  </div>
+
+  <!-- Firebase (You will paste config here) -->
+  <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.17.1/firebase-database.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
